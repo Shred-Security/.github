@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/gh-header.png" alt="Shred">
+  <img src="./assets/gh-header.jpg" alt="Shred">
 </p>
 
 Shred Security is a research-driven security firm specializing in smart contract auditing, threat modeling, and blockchain security.
