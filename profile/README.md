@@ -2,8 +2,7 @@
   <img src="./assets/gh-header.jpg" alt="Shred">
 </p>
 
-Shred Security is a research-driven security firm specializing in smart contract auditing, threat modeling, and blockchain security.
-Our audits consistently uncover high-impact vulnerabilities missed by others, backed by a proven track record of top public competition placements and bounty hunting, security partnerships with leading protocols.
+End-to-end security for evolving protocols - professionally audited, independently challenged, and continuously monitored.
 
 ### Audits Portfolio
 [Link](https://shredsecurity.io/portfolio)
