@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./assets/gh-header.jpg" alt="Shred">
+  <img src="./assets/header.jpg" alt="Shred">
 </p>
-
-End-to-end security for evolving protocols - professionally audited, independently challenged, and continuously monitored.
 
 ### Audits Portfolio
 [Link](https://shredsecurity.io/portfolio)
