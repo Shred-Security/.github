@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.jpg" alt="Shred">
+  <img src="./assets/header1.jpg" alt="Shred">
 </p>
 
 ### Audits Portfolio
